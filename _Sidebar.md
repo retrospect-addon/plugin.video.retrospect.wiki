@@ -1,0 +1,10 @@
+## Getting started
+- [[Home|Home]]
+- [[Installation|Installation]]
+<!--[[Configuration|Configration]]-->
+
+## Quick links
+
+- [Sources](https://github.com/retrospect-addon/plugin.video.retrospect)
+- [Forum](https://forum.kodi.tv/showthread.php?tid=25522)
+- [Homepage](https://www.rieter.net/content/)
