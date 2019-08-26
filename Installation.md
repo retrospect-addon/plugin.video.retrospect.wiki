@@ -1,7 +1,7 @@
 There are two ways to install Retrospect, depending on what version of Kodi you are using:
 
 ### Kodi Leia and later
-Let's start with the most recent version of Kodi: Leia (18.0) and newer version such as Matrix (19.0). Users running these version of Kodi can easy install Retrospect via the Kodi repository. Follow these steps (keep in mind they might slightly differ depending on your skin):
+Starting from Kodi Leia (v18), you can easy install Retrospect via the Kodi repository. Either search the add-ons in the Kodi repository for Retrospect and install it. You can also follow these steps (keep in mind they might slightly differ depending on your skin). 
 
 1. Go to Add-ons
 1. Add-on Browser
@@ -20,6 +20,7 @@ If you are running Kodi Krypton the only way to install Retrospect is to install
 
 1. Download the latest release zip file from here: [https://github.com/retrospect-addon/plugin.video.retrospect/releases](https://github.com/retrospect-addon/plugin.video.retrospect/releases)
 1. Open Kodi
+1. Transfer the file to you Kodi system (_optional_)
 1. Go to Add-ons
 1. Add-on Browser
 1. Install from zip file
