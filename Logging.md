@@ -2,31 +2,31 @@ If you have problem with Retrospect the first place to look is the `retrospect.l
 
 For **Windows**:
 
-`C:\Users\<username>\AppData\Roaming\Kodi\userdata\addon_data\plugin.video.retrospect\`
+    C:\Users\<username>\AppData\Roaming\Kodi\userdata\addon_data\plugin.video.retrospect\
 
 or on a portable install here:
 
-`<Kodi Install Folder>\portable_data\userdata\addon_data\plugin.video.retrospect\`
+    <Kodi Install Folder>\portable_data\userdata\addon_data\plugin.video.retrospect\
 
 On **ATV2** you will find it here:
 
-`/private/var/mobile/Library/Preferences/Kodi/userdata/addon_data/plugin.video.retrospect/`
+    /private/var/mobile/Library/Preferences/Kodi/userdata/addon_data/plugin.video.retrospect/
 
 On **Raspberry Pi** you will most likely find it here*:
 
-`/home/pi/.kodi/userdata/addon_data/plugin.video.retrospect/`
+    /home/pi/.kodi/userdata/addon_data/plugin.video.retrospect/
 
 Or here*:
 
-`/home/xbian/.kodi/userdata/addon_data/plugin.video.retrospect/`
+    /home/xbian/.kodi/userdata/addon_data/plugin.video.retrospect/
 
 And on **OpenELEC/CoreElec** you will find it here*:
 
-`/storage/.kodi/userdata/addon_data/plugin.video.retrospect/` 
+    /storage/.kodi/userdata/addon_data/plugin.video.retrospect/
 
 And on **Android** device*:
 
-`/sdcard/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.retrospect/`
+    /sdcard/Android/data/org.xbmc.kodi/files/.kodi/userdata/addon_data/plugin.video.retrospect/
 
 \* **NOTE:** Keep in mind that the .kodi path might be hidden on your OS.
 
