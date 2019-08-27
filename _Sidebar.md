@@ -1,6 +1,7 @@
 ## Getting started
 - [[Home|Home]]
 - [[Installation|Installation]]
+- [[Logging|Logging]]
 <!--[[Configuration|Configration]]-->
 
 ## Quick links
