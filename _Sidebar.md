@@ -1,5 +1,6 @@
 ## Getting started
 - [[Home|Home]]
+- [[Channel Status|Channel-Status]]
 - [[Installation|Installation]]
 - [[Logging|Logging]]
 <!--[[Configuration|Configration]]-->
