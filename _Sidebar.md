@@ -2,6 +2,7 @@
 - [[Home|Home]]
 - [[Channel Status|Channel-Status]]
 - [[Installation|Installation]]
+- [[Nightly Builds|Nightly]]
 - [[Logging|Logging]]
 <!--[[Configuration|Configration]]-->
 
