@@ -11,7 +11,7 @@ The following table shows a list of the channels that are currently available an
 ## Dutch Channels (Nederlandse zenders)
  Name                   | Status                        | Details 
 :-----------------------|:-----------------------------:|---------------------------------
-NPO Start               |![Warning](./images/yellow.png)|The most recent Widevine CDM is required for playback of NPO streams|
+NPO Start               |![Ok](./images/green.png)|The most recent Widevine CDM is required for playback of NPO streams|
 RTL XL                  |![Ok](./images/green.png)      |Paid items are not viewable.
 Kijk.nl                 |![Ok](./images/green.png)      |Including: SBS 6, SBS 9, NET 5 and Veronica
 MTV.nl                  |![Ok](./images/green.png)      | 
