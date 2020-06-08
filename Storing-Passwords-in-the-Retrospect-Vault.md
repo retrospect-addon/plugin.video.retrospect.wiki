@@ -16,4 +16,4 @@ Before a Vault can be used, the user is asked to set a **PIN** and confirm that 
 In order to access (either store or retrieve) data from the Vault, the user is prompted for his/her **PIN**. Retrospect uses that **PIN** and the Scrypt algorithm to generate the **PINWord** and decrypts the **Vault Key**. That **Vault Key** is then used to either encrypt or decrypt the data using AES.
 
 ### Resetting the Vault
-If an user has forgotten the **PIN**, there is no way of recovering the data. The only solution is to reset the Vault and pick a new **PIN** and generate a new **Vault Key**.
+If a user has forgotten the **PIN**, there is no way of recovering the data. The only solution is to reset the Vault and pick a new **PIN** and generate a new **Vault Key**.
