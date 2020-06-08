@@ -4,6 +4,7 @@
 - [[Installation|Installation]]
 - [[Nightly Builds|Nightly]]
 - [[Logging|Logging]]
+- [[Passwords|Storing-Passwords-in-the-Retrospect-Vault]]
 <!--[[Configuration|Configration]]-->
 
 ## Quick links
